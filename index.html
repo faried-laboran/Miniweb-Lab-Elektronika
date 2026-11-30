@@ -150,20 +150,15 @@
   // 2. URL Aplikasi SIMLAB yang berisi modal form (untuk 4 tombol di Card 2)
   const URL_APLIKASI_SIMLAB = "https://script.google.com/macros/s/AKfycbx3Ch_ofdOZou_1U15lCuMHndpidk3C1b7Dqc12LMCOk9Sln7s8oxfgdPj1fJrI8_I/exec";
 
-  // Helper pembungkus AccountChooser agar HP multi-akun Google tidak error "Unable to open the file"
-  function buatLinkAmanHP(targetUrl) {
-    return "https://accounts.google.com/AccountChooser?continue=" + encodeURIComponent(targetUrl);
-  }
-
   // Card 1 masuk ke halaman Portal Website Utama
-  document.getElementById("btn-web-utama").href = buatLinkAmanHP(URL_WEBSITE_UTAMA);
+  document.getElementById("btn-web-utama").href = URL_WEBSITE_UTAMA;
 
   // Card 2 masuk ke Aplikasi SIMLAB dan langsung buka modal form-nya
-  document.getElementById("link-logbook").href   = buatLinkAmanHP(URL_APLIKASI_SIMLAB + "?open=logbook");
-  document.getElementById("link-loan").href      = buatLinkAmanHP(URL_APLIKASI_SIMLAB + "?open=loan");
-  document.getElementById("link-component").href = buatLinkAmanHP(URL_APLIKASI_SIMLAB + "?open=component");
-  document.getElementById("link-ticket").href    = buatLinkAmanHP(URL_APLIKASI_SIMLAB + "?open=ticket");
+  document.getElementById("link-logbook").href   = URL_APLIKASI_SIMLAB + "?open=logbook";
+  document.getElementById("link-loan").href      = URL_APLIKASI_SIMLAB + "?open=loan";
+  document.getElementById("link-component").href = URL_APLIKASI_SIMLAB + "?open=component";
+  document.getElementById("link-ticket").href    = URL_APLIKASI_SIMLAB + "?open=ticket";
 </script>
-
+  
 </body>
 </html>
