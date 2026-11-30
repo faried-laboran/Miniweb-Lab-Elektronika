@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Mobile - Lab Elektronika</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background-color: #f1f5f9;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .lab-mobile-wrapper {
+      width: 100%;
+      max-width: 460px;
+    }
+    .quick-grid-mobile {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .quick-btn-asli {
+      background: linear-gradient(180deg, #ffffff 0%, #e0f2fe 60%, #bae6fd 100%);
+      border: 1px solid #7dd3fc;
+      border-radius: 10px;
+      padding: 12px;
+      color: #0b2545;
+      font-size: 0.8rem;
+      font-weight: 800;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(7, 25, 52, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      transition: transform 0.15s ease;
+    }
+    .quick-btn-asli:active {
+      transform: scale(0.97);
+    }
+    .icon-box {
+      background: #134074;
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 5px rgba(19, 64, 116, 0.25);
+    }
+    @media (max-width: 400px) {
+      .quick-header-row {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="lab-mobile-wrapper">
+
+  <!-- CARD 1: PORTAL WEBSITE UTAMA -->
+  <div style="background: linear-gradient(135deg, #0b2545 0%, #134074 100%); border: 2px solid #fbbf24; border-radius: 14px; padding: 18px; margin-bottom: 16px; box-shadow: 0 8px 20px rgba(19, 64, 116, 0.2); color: #ffffff;">
+    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+      <span style="background: rgba(251, 191, 36, 0.15); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.4); font-size: 0.7rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; letter-spacing: 0.05em;">
+        SIM LABORATORY
+      </span>
+      <span style="color: #4ade80; font-size: 0.75rem; font-weight: 600;">● Mobile Hub</span>
+    </div>
+    
+    <h2 style="margin-bottom: 6px; font-size: 1.2rem; font-weight: 800; color: #ffffff;">
+      Website Lab Elektronika
+    </h2>
+    <p style="margin-bottom: 14px; font-size: 0.82rem; color: rgba(255, 255, 255, 0.8); line-height: 1.4;">
+      Masuk ke dashboard penuh SIM Laboratory untuk melihat inventaris, riwayat logbook, dan jadwal praktikum.
+    </p>
+
+    <a id="btn-web-utama" href="#" target="_top" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; background: #fbbf24; color: #0b2545; font-weight: 800; font-size: 0.9rem; padding: 12px; border-radius: 10px; text-decoration: none; box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);">
+      <span>Buka Website Utama</span>
+      <span>➔</span>
+    </a>
+  </div>
+
+  <!-- CARD 2: QUICK ACTION HUB -->
+  <div class="quick-action-hub" style="background: #0b2545 !important; border: 2px solid #fbbf24; border-radius: 14px; padding: 16px; box-shadow: 0 8px 20px rgba(19, 64, 116, 0.16), inset 0 0 0 1px rgba(251, 191, 36, 0.25);">
+    
+    <div class="quick-header-row" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
+      <div style="display: flex; align-items: center; gap: 7px;">
+        <span style="background: #fbbf24; color: #0b2545; width: 18px; height: 18px; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 0.72rem;">⚡</span>
+        <span style="color: #fbbf24; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;">
+          QUICK ACTION HUB • AKSES CEPAT
+        </span>
+      </div>
+      <span style="color: rgba(255, 255, 255, 0.72); font-size: 0.7rem;">
+        Pilih pintasan formulir
+      </span>
+    </div>
+
+    <div class="quick-grid-mobile">
+      <!-- 1. Form Daftar E-Logbook -->
+      <a id="link-logbook" href="#" target="_top" class="quick-btn-asli">
+        <span class="icon-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        </span>
+        <span style="line-height: 1.25;">Form Daftar E-Logbook</span>
+      </a>
+
+      <!-- 2. Form Peminjaman Alat / Instrumen -->
+      <a id="link-loan" href="#" target="_top" class="quick-btn-asli">
+        <span class="icon-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </span>
+        <span style="line-height: 1.25;">Form Peminjaman Alat / Instrumen</span>
+      </a>
+
+      <!-- 3. Form Permintaan Komponen / Bahan -->
+      <a id="link-component" href="#" target="_top" class="quick-btn-asli">
+        <span class="icon-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </span>
+        <span style="line-height: 1.25;">Form Permintaan Komponen / Bahan</span>
+      </a>
+
+      <!-- 4. Form Laporan Kerusakan Alat -->
+      <a id="link-ticket" href="#" target="_top" class="quick-btn-asli">
+        <span class="icon-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        </span>
+        <span style="line-height: 1.25;">Form Laporan Kerusakan Alat</span>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  // 1. URL Website Profil / Portal Utama Lab Elektronika (untuk Card 1)
+  const URL_WEBSITE_UTAMA = "https://script.google.com/macros/s/AKfycbwYAEEzuKl40rznjoEfTAQ9hD2lX0UQ3IgIyQK16MTpMUKxrIDP06rcNEE-SF34NfBa1w/exec";
+
+  // 2. URL Aplikasi SIMLAB yang berisi modal form (untuk 4 tombol di Card 2)
+  const URL_APLIKASI_SIMLAB = "https://script.google.com/macros/s/AKfycbx3Ch_ofdOZou_1U15lCuMHrvlpidk3G1b7Dqc12LMC0k9Sln7sBoxifgdPj1fJH8_l/exec";
+
+  // Card 1 masuk ke halaman Portal Website Utama
+  document.getElementById("btn-web-utama").href = URL_WEBSITE_UTAMA;
+
+  // Card 2 masuk ke Aplikasi SIMLAB dan langsung buka modal form-nya
+  document.getElementById("link-logbook").href   = URL_APLIKASI_SIMLAB + "?open=logbook";
+  document.getElementById("link-loan").href      = URL_APLIKASI_SIMLAB + "?open=loan";
+  document.getElementById("link-component").href = URL_APLIKASI_SIMLAB + "?open=component";
+  document.getElementById("link-ticket").href    = URL_APLIKASI_SIMLAB + "?open=ticket";
+
+</script>
+
+</body>
+</html>
